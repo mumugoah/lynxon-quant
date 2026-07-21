@@ -1,0 +1,216 @@
+{
+  "version": 1,
+  "name": "frozen-ai-hk-us-ohlcv-2021-2024",
+  "source": "Yahoo Finance via yfinance; downloaded once by this script",
+  "price_adjustment": "OHLC multiplied by Adj Close / Close (split and dividend adjusted)",
+  "start": "2021-01-01",
+  "end_exclusive": "2025-01-01",
+  "instruments": [
+    {
+      "ticker": "NVDA",
+      "market": "US",
+      "category": "semiconductor",
+      "file": "NVDA.csv",
+      "rows": 1005
+    },
+    {
+      "ticker": "AMD",
+      "market": "US",
+      "category": "semiconductor",
+      "file": "AMD.csv",
+      "rows": 1005
+    },
+    {
+      "ticker": "AVGO",
+      "market": "US",
+      "category": "semiconductor",
+      "file": "AVGO.csv",
+      "rows": 1005
+    },
+    {
+      "ticker": "INTC",
+      "market": "US",
+      "category": "semiconductor",
+      "file": "INTC.csv",
+      "rows": 1005
+    },
+    {
+      "ticker": "MU",
+      "market": "US",
+      "category": "memory",
+      "file": "MU.csv",
+      "rows": 1005
+    },
+    {
+      "ticker": "TSM",
+      "market": "US",
+      "category": "foundry",
+      "file": "TSM.csv",
+      "rows": 1005
+    },
+    {
+      "ticker": "ASML",
+      "market": "US",
+      "category": "equipment",
+      "file": "ASML.csv",
+      "rows": 1005
+    },
+    {
+      "ticker": "AMAT",
+      "market": "US",
+      "category": "equipment",
+      "file": "AMAT.csv",
+      "rows": 1005
+    },
+    {
+      "ticker": "LRCX",
+      "market": "US",
+      "category": "equipment",
+      "file": "LRCX.csv",
+      "rows": 1005
+    },
+    {
+      "ticker": "KLAC",
+      "market": "US",
+      "category": "equipment",
+      "file": "KLAC.csv",
+      "rows": 1005
+    },
+    {
+      "ticker": "QCOM",
+      "market": "US",
+      "category": "semiconductor",
+      "file": "QCOM.csv",
+      "rows": 1005
+    },
+    {
+      "ticker": "MSFT",
+      "market": "US",
+      "category": "cloud",
+      "file": "MSFT.csv",
+      "rows": 1005
+    },
+    {
+      "ticker": "GOOGL",
+      "market": "US",
+      "category": "cloud",
+      "file": "GOOGL.csv",
+      "rows": 1005
+    },
+    {
+      "ticker": "AMZN",
+      "market": "US",
+      "category": "cloud",
+      "file": "AMZN.csv",
+      "rows": 1005
+    },
+    {
+      "ticker": "ORCL",
+      "market": "US",
+      "category": "cloud",
+      "file": "ORCL.csv",
+      "rows": 1005
+    },
+    {
+      "ticker": "PLTR",
+      "market": "US",
+      "category": "ai_application",
+      "file": "PLTR.csv",
+      "rows": 1005
+    },
+    {
+      "ticker": "SNOW",
+      "market": "US",
+      "category": "data_cloud",
+      "file": "SNOW.csv",
+      "rows": 1005
+    },
+    {
+      "ticker": "DDOG",
+      "market": "US",
+      "category": "observability",
+      "file": "DDOG.csv",
+      "rows": 1005
+    },
+    {
+      "ticker": "0700.HK",
+      "market": "HK",
+      "category": "platform",
+      "lot_size": 100,
+      "file": "0700_HK.csv",
+      "rows": 982
+    },
+    {
+      "ticker": "9988.HK",
+      "market": "HK",
+      "category": "cloud",
+      "lot_size": 100,
+      "file": "9988_HK.csv",
+      "rows": 982
+    },
+    {
+      "ticker": "3690.HK",
+      "market": "HK",
+      "category": "ai_application",
+      "lot_size": 100,
+      "file": "3690_HK.csv",
+      "rows": 982
+    },
+    {
+      "ticker": "1810.HK",
+      "market": "HK",
+      "category": "device",
+      "lot_size": 200,
+      "file": "1810_HK.csv",
+      "rows": 982
+    },
+    {
+      "ticker": "0981.HK",
+      "market": "HK",
+      "category": "foundry",
+      "lot_size": 1000,
+      "file": "0981_HK.csv",
+      "rows": 982
+    },
+    {
+      "ticker": "1347.HK",
+      "market": "HK",
+      "category": "foundry",
+      "lot_size": 1000,
+      "file": "1347_HK.csv",
+      "rows": 982
+    },
+    {
+      "ticker": "9618.HK",
+      "market": "HK",
+      "category": "platform",
+      "lot_size": 50,
+      "file": "9618_HK.csv",
+      "rows": 982
+    },
+    {
+      "ticker": "9999.HK",
+      "market": "HK",
+      "category": "ai_application",
+      "lot_size": 100,
+      "file": "9999_HK.csv",
+      "rows": 982
+    },
+    {
+      "ticker": "1024.HK",
+      "market": "HK",
+      "category": "ai_application",
+      "lot_size": 100,
+      "file": "1024_HK.csv",
+      "rows": 958
+    },
+    {
+      "ticker": "9888.HK",
+      "market": "HK",
+      "category": "ai_application",
+      "lot_size": 100,
+      "file": "9888_HK.csv",
+      "rows": 928
+    }
+  ]
+}

@@ -17,6 +17,10 @@ dev = [
     "ruff>=0.8",
     "pyright>=1.1.390",
     "scipy-stubs>=1.18.0.1",
+    "jupyterlab>=4.6.1",
+    "jupyterlab-lsp>=5.3.0",
+    "python-lsp-server[all]>=1.14.0",
+    "ipykernel>=7.3.0",
 ]
 
 [build-system]
